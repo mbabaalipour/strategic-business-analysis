@@ -90,4 +90,3 @@ The recommendations and proposed initiatives represent analytical proposals, not
 ## Disclaimer
 
 This project was independently prepared by the author as part of a recruitment assessment. It is not an official publication of Mili Group and does not imply endorsement by the organization.
-
